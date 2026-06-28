@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Simple Game with Health Bar</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="game-wrap">
+    <canvas id="gameCanvas" width="800" height="500"></canvas>
+    <div id="hud">
+      <div id="health-container">
+        <div id="health-bar"></div>
+      </div>
+      <div id="hp-text">HP: <span id="hp-value">100</span>/100</div>
+    </div>
+    <div id="overlay" class="hidden">
+      <div id="overlay-content">
+        <h1>Game Over</h1>
+        <button id="restart">Restart</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
